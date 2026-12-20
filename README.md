@@ -1,5 +1,7 @@
 # [Открыть дипломную работу](Anti-Doping%20project/01_Диплом.ipynb)
 
+**[Смотреть результаты и таблицы без запуска Docker](Anti-Doping%20project/results/README.md)**
+
 **Система поддержки принятия решений в антидопинговой работе**
 
 [Материалы проекта и запуск сервиса](Anti-Doping%20project/) · [Презентация](Anti-Doping%20project/docs/defense.pptx)
