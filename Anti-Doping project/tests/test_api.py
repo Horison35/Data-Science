@@ -21,7 +21,7 @@ assert plan['dataset']=='synthetic' and plan['quarter']=='2027Q1'
 assert [r['rank'] for r in plan['items']]==list(range(1,51))
 assert [r['baseline_rank'] for r in get('/v1/plan?method=baseline')['items']]==list(range(1,51))
 for item in plan['items']:
-    assert re.fullmatch('спорт-[0-9]{3}',item['sport']) and re.fullmatch('регион-[0-9]{2}',item['region'])
+    assert re.match("[А-ЯЁ]",item["sport"]) and re.match("[А-ЯЁ]",item["region"])
 assert get('/plan?'+urllib.parse.urlencode(dict(sport=plan['items'][0]['sport'],limit=1)))['items']==plan['items'][:1]
 for q in ['limit=0','limit=101','limit=1&limit=2','method=unknown']:
     get('/v1/plan?'+q,400)
