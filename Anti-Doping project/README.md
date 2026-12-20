@@ -6,7 +6,7 @@
 
 Какие 50 сочетаний вида спорта и региона следует в первую очередь рассмотреть специалисту в следующем квартале? В дипломе сравниваются два способа отбора. Эвристика учитывает частоты по виду спорта и региону по отдельности. Ансамбль CatBoost дополнительно использует историю конкретной пары.
 
-[Презентация, 6 слайдов](https://github.com/Horison35/Data-Science/releases/download/diploma-v1.0/defense.pptx) · [Методика](docs/research.md) · [Все 15 критериев проверки](docs/criteria.md)
+[Презентация, 6 слайдов](https://github.com/Horison35/Data-Science/releases/download/diploma-v1.0/defense.pptx) · [Методика](docs/research.md)
 
 ## Результат
 
@@ -23,7 +23,7 @@
 
 ## Запуск без исходного реестра
 
-Для работы достаточно Docker. Загрузить образ можно из Docker Hub или [скачать экспортированный TAR](https://github.com/Horison35/Data-Science/releases/download/diploma-v1.0/anti-doping-demo-v1.tar) и выполнить [проверку без доступа к сети](docs/criteria.md#проверка-образа).
+Для работы достаточно Docker. Загрузить образ можно из Docker Hub или [скачать экспортированный TAR](https://github.com/Horison35/Data-Science/releases/download/diploma-v1.0/anti-doping-demo-v1.tar) и загрузить его командой `docker load -i anti-doping-demo-v1.tar`.
 
 Образ [model-v1](https://hub.docker.com/r/horizonkv/anti-doping-diploma-demo/tags) содержит три обученные модели. В API представлены 10 033 сочетания видов спорта и регионов. Названия реальны, а наблюдения для демонстрации сгенерированы искусственно. По этим оценкам нельзя судить о ситуации в конкретном регионе. При запуске сервис пересчитывает оценки по деревьям, сверяет их с эталоном CatBoost и сохраняет рейтинг в памяти. По этим примерам нельзя восстановить метрики исследования.
 
