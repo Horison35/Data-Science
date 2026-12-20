@@ -1,0 +1,7 @@
+*
+!service.py
+!models/
+models/*
+!models/*.json
+
+!server.lock
