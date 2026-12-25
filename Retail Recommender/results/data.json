@@ -1,0 +1,26 @@
+{
+  "rows": 2756101,
+  "duplicates": 460,
+  "visitors": 1407580,
+  "items": 235061,
+  "first": "2015-05-03T03:00:04.384000+00:00",
+  "last": "2015-09-18T02:59:47.788000+00:00",
+  "events": {
+    "view": 2664312,
+    "addtocart": 69332,
+    "transaction": 22457
+  },
+  "clean_events": {
+    "addtocart": 68966,
+    "transaction": 22457,
+    "view": 2664218
+  },
+  "orders": 17672,
+  "categories": 1669,
+  "roots": 25,
+  "properties": [
+    10999999,
+    9275903
+  ],
+  "property_items": 417053
+}

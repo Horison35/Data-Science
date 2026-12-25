@@ -1,0 +1,14 @@
+.DS_Store
+*.tar
+*.zip
+*.csv
+*.bin
+.env*
+*.key
+*.pem
+data/
+model/
+service/snapshot/
+reports/
+reproduction/
+.venv/

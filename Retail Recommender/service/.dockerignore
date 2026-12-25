@@ -1,0 +1,8 @@
+*
+!requirements.txt
+!app.py
+!snapshot.py
+!__init__.py
+!snapshot/
+!snapshot/manifest.json
+!snapshot/top20.bin

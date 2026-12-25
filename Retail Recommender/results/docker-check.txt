@@ -1,0 +1,10 @@
+linux/arm64
+{'cutoff': '2015-09-18T03:00:00+00:00', 'model': 'intent', 'status': 'ok'}
+{'k': 5, 'recommendations': [355908, 16813, 97139, 235771, 280375], 'source': 'personalized', 'visitorid': 257597} {'k': 5, 'recommendations': [17114, 76060, 245085, 461686, 320130], 'source': 'popular', 'visitorid': 99999999}
+OK: documented examples, 4xx responses, 100 concurrent-batch requests, metrics
+healthy
+linux/amd64
+{'cutoff': '2015-09-18T03:00:00+00:00', 'model': 'intent', 'status': 'ok'}
+{'k': 5, 'recommendations': [355908, 16813, 97139, 235771, 280375], 'source': 'personalized', 'visitorid': 257597} {'k': 5, 'recommendations': [17114, 76060, 245085, 461686, 320130], 'source': 'popular', 'visitorid': 99999999}
+OK: documented examples, 4xx responses, 100 concurrent-batch requests, metrics
+healthy

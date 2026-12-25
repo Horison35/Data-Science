@@ -1,0 +1,423 @@
+{
+  "selected": "intent",
+  "scores": {
+    "popular": {
+      "warm": {
+        "cases": 238,
+        "hits": 12,
+        "targets": 793,
+        "matches": 15,
+        "recall10": 0.03219766581768824,
+        "hitrate10": 0.05042016806722689
+      },
+      "cold": {
+        "cases": 916,
+        "hits": 16,
+        "targets": 1193,
+        "matches": 16,
+        "recall10": 0.01564774381368268,
+        "hitrate10": 0.017467248908296942
+      },
+      "all": {
+        "cases": 1154,
+        "hits": 28,
+        "targets": 1986,
+        "matches": 31,
+        "recall10": 0.019060985960089368,
+        "hitrate10": 0.024263431542461005
+      }
+    },
+    "recent": {
+      "warm": {
+        "cases": 238,
+        "hits": 63,
+        "targets": 793,
+        "matches": 73,
+        "recall10": 0.23715819661197815,
+        "hitrate10": 0.2647058823529412
+      },
+      "cold": {
+        "cases": 916,
+        "hits": 16,
+        "targets": 1193,
+        "matches": 16,
+        "recall10": 0.01564774381368268,
+        "hitrate10": 0.017467248908296942
+      },
+      "all": {
+        "cases": 1154,
+        "hits": 79,
+        "targets": 1986,
+        "matches": 89,
+        "recall10": 0.06133187532667603,
+        "hitrate10": 0.0684575389948007
+      }
+    },
+    "related": {
+      "warm": {
+        "cases": 238,
+        "hits": 31,
+        "targets": 793,
+        "matches": 34,
+        "recall10": 0.11283513405362144,
+        "hitrate10": 0.13025210084033614
+      },
+      "cold": {
+        "cases": 916,
+        "hits": 16,
+        "targets": 1193,
+        "matches": 16,
+        "recall10": 0.01564774381368268,
+        "hitrate10": 0.017467248908296942
+      },
+      "all": {
+        "cases": 1154,
+        "hits": 47,
+        "targets": 1986,
+        "matches": 50,
+        "recall10": 0.035691590327638856,
+        "hitrate10": 0.04072790294627383
+      }
+    },
+    "hybrid": {
+      "warm": {
+        "cases": 238,
+        "hits": 68,
+        "targets": 793,
+        "matches": 76,
+        "recall10": 0.2579565159397092,
+        "hitrate10": 0.2857142857142857
+      },
+      "cold": {
+        "cases": 916,
+        "hits": 16,
+        "targets": 1193,
+        "matches": 16,
+        "recall10": 0.01564774381368268,
+        "hitrate10": 0.017467248908296942
+      },
+      "all": {
+        "cases": 1154,
+        "hits": 84,
+        "targets": 1986,
+        "matches": 92,
+        "recall10": 0.06562130340293251,
+        "hitrate10": 0.07279029462738301
+      }
+    },
+    "intent": {
+      "warm": {
+        "cases": 238,
+        "hits": 70,
+        "targets": 793,
+        "matches": 79,
+        "recall10": 0.2622204942583094,
+        "hitrate10": 0.29411764705882354
+      },
+      "cold": {
+        "cases": 916,
+        "hits": 16,
+        "targets": 1193,
+        "matches": 16,
+        "recall10": 0.01564774381368268,
+        "hitrate10": 0.017467248908296942
+      },
+      "all": {
+        "cases": 1154,
+        "hits": 86,
+        "targets": 1986,
+        "matches": 95,
+        "recall10": 0.06650070274420361,
+        "hitrate10": 0.07452339688041594
+      }
+    }
+  },
+  "folds": [
+    {
+      "training": {
+        "strategy": "popular",
+        "cutoff": "2015-08-21T03:00:00+00:00",
+        "train_rows": 2262025,
+        "users": 1152791,
+        "in_stock": 55183,
+        "links": 195771
+      },
+      "end": "2015-08-28T03:00:00+00:00",
+      "scores": {
+        "popular": {
+          "warm": {
+            "cases": 125,
+            "hits": 7,
+            "targets": 430,
+            "matches": 9,
+            "recall10": 0.03641929824561404,
+            "hitrate10": 0.056
+          },
+          "cold": {
+            "cases": 466,
+            "hits": 7,
+            "targets": 591,
+            "matches": 7,
+            "recall10": 0.013948497854077254,
+            "hitrate10": 0.015021459227467811
+          },
+          "all": {
+            "cases": 591,
+            "hits": 14,
+            "targets": 1021,
+            "matches": 16,
+            "recall10": 0.018701205212693323,
+            "hitrate10": 0.023688663282571912
+          }
+        },
+        "recent": {
+          "warm": {
+            "cases": 125,
+            "hits": 40,
+            "targets": 430,
+            "matches": 48,
+            "recall10": 0.28594920634920634,
+            "hitrate10": 0.32
+          },
+          "cold": {
+            "cases": 466,
+            "hits": 7,
+            "targets": 591,
+            "matches": 7,
+            "recall10": 0.013948497854077254,
+            "hitrate10": 0.015021459227467811
+          },
+          "all": {
+            "cases": 591,
+            "hits": 47,
+            "targets": 1021,
+            "matches": 55,
+            "recall10": 0.0714782585340961,
+            "hitrate10": 0.07952622673434856
+          }
+        },
+        "related": {
+          "warm": {
+            "cases": 125,
+            "hits": 23,
+            "targets": 430,
+            "matches": 26,
+            "recall10": 0.1625714285714286,
+            "hitrate10": 0.184
+          },
+          "cold": {
+            "cases": 466,
+            "hits": 7,
+            "targets": 591,
+            "matches": 7,
+            "recall10": 0.013948497854077254,
+            "hitrate10": 0.015021459227467811
+          },
+          "all": {
+            "cases": 591,
+            "hits": 30,
+            "targets": 1021,
+            "matches": 33,
+            "recall10": 0.045383127870437516,
+            "hitrate10": 0.050761421319796954
+          }
+        },
+        "hybrid": {
+          "warm": {
+            "cases": 125,
+            "hits": 42,
+            "targets": 430,
+            "matches": 48,
+            "recall10": 0.30794920634920636,
+            "hitrate10": 0.336
+          },
+          "cold": {
+            "cases": 466,
+            "hits": 7,
+            "targets": 591,
+            "matches": 7,
+            "recall10": 0.013948497854077254,
+            "hitrate10": 0.015021459227467811
+          },
+          "all": {
+            "cases": 591,
+            "hits": 49,
+            "targets": 1021,
+            "matches": 55,
+            "recall10": 0.07613138882174415,
+            "hitrate10": 0.0829103214890017
+          }
+        },
+        "intent": {
+          "warm": {
+            "cases": 125,
+            "hits": 42,
+            "targets": 430,
+            "matches": 49,
+            "recall10": 0.30909206349206353,
+            "hitrate10": 0.336
+          },
+          "cold": {
+            "cases": 466,
+            "hits": 7,
+            "targets": 591,
+            "matches": 7,
+            "recall10": 0.013948497854077254,
+            "hitrate10": 0.015021459227467811
+          },
+          "all": {
+            "cases": 591,
+            "hits": 49,
+            "targets": 1021,
+            "matches": 56,
+            "recall10": 0.07637310987564795,
+            "hitrate10": 0.0829103214890017
+          }
+        }
+      }
+    },
+    {
+      "training": {
+        "strategy": "popular",
+        "cutoff": "2015-08-28T03:00:00+00:00",
+        "train_rows": 2385242,
+        "users": 1216394,
+        "in_stock": 54307,
+        "links": 201130
+      },
+      "end": "2015-09-04T03:00:00+00:00",
+      "scores": {
+        "popular": {
+          "warm": {
+            "cases": 113,
+            "hits": 5,
+            "targets": 363,
+            "matches": 6,
+            "recall10": 0.027527718441664125,
+            "hitrate10": 0.04424778761061947
+          },
+          "cold": {
+            "cases": 450,
+            "hits": 9,
+            "targets": 602,
+            "matches": 9,
+            "recall10": 0.017407407407407406,
+            "hitrate10": 0.02
+          },
+          "all": {
+            "cases": 563,
+            "hits": 14,
+            "targets": 965,
+            "matches": 15,
+            "recall10": 0.019438659888528203,
+            "hitrate10": 0.02486678507992895
+          }
+        },
+        "recent": {
+          "warm": {
+            "cases": 113,
+            "hits": 23,
+            "targets": 363,
+            "matches": 25,
+            "recall10": 0.1831858407079646,
+            "hitrate10": 0.20353982300884957
+          },
+          "cold": {
+            "cases": 450,
+            "hits": 9,
+            "targets": 602,
+            "matches": 9,
+            "recall10": 0.017407407407407406,
+            "hitrate10": 0.02
+          },
+          "all": {
+            "cases": 563,
+            "hits": 32,
+            "targets": 965,
+            "matches": 34,
+            "recall10": 0.05068087625814092,
+            "hitrate10": 0.056838365896980464
+          }
+        },
+        "related": {
+          "warm": {
+            "cases": 113,
+            "hits": 8,
+            "targets": 363,
+            "matches": 8,
+            "recall10": 0.05781710914454277,
+            "hitrate10": 0.07079646017699115
+          },
+          "cold": {
+            "cases": 450,
+            "hits": 9,
+            "targets": 602,
+            "matches": 9,
+            "recall10": 0.017407407407407406,
+            "hitrate10": 0.02
+          },
+          "all": {
+            "cases": 563,
+            "hits": 17,
+            "targets": 965,
+            "matches": 17,
+            "recall10": 0.02551805802249852,
+            "hitrate10": 0.03019538188277087
+          }
+        },
+        "hybrid": {
+          "warm": {
+            "cases": 113,
+            "hits": 26,
+            "targets": 363,
+            "matches": 28,
+            "recall10": 0.20265486725663714,
+            "hitrate10": 0.23008849557522124
+          },
+          "cold": {
+            "cases": 450,
+            "hits": 9,
+            "targets": 602,
+            "matches": 9,
+            "recall10": 0.017407407407407406,
+            "hitrate10": 0.02
+          },
+          "all": {
+            "cases": 563,
+            "hits": 35,
+            "targets": 965,
+            "matches": 37,
+            "recall10": 0.05458851391355832,
+            "hitrate10": 0.06216696269982238
+          }
+        },
+        "intent": {
+          "warm": {
+            "cases": 113,
+            "hits": 28,
+            "targets": 363,
+            "matches": 30,
+            "recall10": 0.21037141324751946,
+            "hitrate10": 0.24778761061946902
+          },
+          "cold": {
+            "cases": 450,
+            "hits": 9,
+            "targets": 602,
+            "matches": 9,
+            "recall10": 0.017407407407407406,
+            "hitrate10": 0.02
+          },
+          "all": {
+            "cases": 563,
+            "hits": 37,
+            "targets": 965,
+            "matches": 39,
+            "recall10": 0.05613730556004091,
+            "hitrate10": 0.06571936056838366
+          }
+        }
+      }
+    }
+  ]
+}
